@@ -4,6 +4,6 @@ Para o desenvolvimento do projeto proposto, iremos utilizar o sistema Expo, uma 
 
 Abaixo temos alguns tutoriais de como preparação o ambiente de programação e como fazer alguns programas básicos usando as tecnologias do projeto.
 
-Preparação de Ambiente
+[Preparação de Ambiente](https://github.com/ES2-UFPI/TourMaker/wiki/Prepara%C3%A7%C3%A3o-do-Ambiente)
 
 Aplicativo de React-Native via Expo

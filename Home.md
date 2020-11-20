@@ -1,6 +1,9 @@
 A seguir, apresentaremos a documentação do TourMaker, um aplicativo que servirá como ajudante na hora de fazer planejamentos de viagens e de visitas. O produto é responsável por criar rotas e roteiros entre pontos de interesses escolhidos pelo usuários, e permitir o Usuário usar o GPS para seguir até os locais desejados.
 ### Tutoriais
 Para o desenvolvimento do projeto proposto, iremos utilizar o sistema Expo, uma ferramenta de desenvolvimento android/ios que facilita a simulação e construção dos aplicativos criados via React-Native.
+
 Abaixo temos alguns tutoriais de como preparação o ambiente de programação e como fazer alguns programas básicos usando as tecnologias do projeto.
+
 Preparação de Ambiente
+
 Aplicativo de React-Native via Expo

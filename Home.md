@@ -1,0 +1,1 @@
+A seguir, apresentaremos a documentação do TourMaker, um aplicativo que servirá como ajudante na hora de fazer planejamentos de viagens e de visitas. O produto é responsável por criar rotas e roteiros entre pontos de interesses escolhidos pelo usuários, e permitir o Usuário usar o GPS para seguir até os locais desejados.

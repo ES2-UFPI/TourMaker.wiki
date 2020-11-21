@@ -25,7 +25,15 @@ Para instalar o sistema expo no seu computador use o seguinte comando:
 
 Para conferir se o sistema foi instalado corretamente, pode-se usar o comando `expo -v`, que deve retornar a versão do Expo-cli instalada.
 
-Para ver o tutorial de como iniciar um projeto expo e fazer uma aplicação basica, [clique aqui](https://github.com/ES2-UFPI/TourMaker/wiki/Aplica%C3%A7%C3%A3o-B%C3%A1sica-com-Expo).
+Para criar um novo projeto Expo, use o comando abaixo, selecionando o template Blank quando questionado. O my-app se refere ao nome do aplicativo.
+
+`expo init my-app`
+
+Para iniciar o servidor de desenvolvimento, abra o prompt de comando na pasta do projeto, e execute o seguinte comando:
+
+`expo start`
+
+Para ver o tutorial de como iniciar um projeto expo e fazer uma aplicação básica, [clique aqui](https://github.com/ES2-UFPI/TourMaker/wiki/Aplica%C3%A7%C3%A3o-B%C3%A1sica-com-Expo).
 
 # Firebase
 

@@ -42,6 +42,6 @@ Para mais informações sobre o Firebase, consulte a [documentação do sistema]
 
 Para o projeto, serão usados o Firebase Authentication e o Realtime Database.
 
-Para incluir o Firebase no seu projeto expo, execute a seguinte linha de comando na pasta de seu projeto: `expo install firebase`
+Para incluir o Firebase no seu projeto expo, execute a seguinte linha de comando dentro da pasta do seu projeto: `expo install firebase`
 
 # Google-Maps

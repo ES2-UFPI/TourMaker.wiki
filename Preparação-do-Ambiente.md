@@ -46,7 +46,7 @@ Para incluir o Firebase no seu projeto expo, execute a seguinte linha de comando
 
 `expo install firebase`
 
-Para ver um exemplo da aplicação pratica das funcionalidades do Firebase em um projeto expo, clique aqui (Adicionar link).
+Para ver um exemplo da aplicação pratica das funcionalidades do Firebase em um projeto expo, [clique aqui](https://github.com/ES2-UFPI/TourMaker/wiki/Aplica%C3%A7%C3%A3o-Expo-com-Firebase).
 
 # React-native-maps
 
@@ -56,4 +56,4 @@ Para adicionar o react-native-maps no seu projeto expo, execute a seguinte linha
 
 `expo install react-native-maps`
 
-Para ver um exemplo da aplicação pratica do react-native-maps em um projeto expo, clique aqui (Adicionar link).
+Para ver um exemplo da aplicação pratica do react-native-maps em um projeto expo, [clique aqui](https://github.com/ES2-UFPI/TourMaker/wiki/Aplica%C3%A7%C3%A3o-Expo-com-React-Native-Maps).

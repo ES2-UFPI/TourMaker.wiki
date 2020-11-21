@@ -46,4 +46,14 @@ Para incluir o Firebase no seu projeto expo, execute a seguinte linha de comando
 
 `expo install firebase`
 
-# Google-Maps
+Para ver um exemplo da aplicação pratica das funcionalidades do Firebase em um projeto expo, clique aqui (Adicionar link).
+
+# React-native-maps
+
+O [react-native-maps](https://github.com/react-community/react-native-maps) fornece um componente de Mapa que utiliza Apple Maps ou Google Maps em iOS e Google Maps em Android.
+
+Para adicionar o react-native-maps no seu projeto expo, execute a seguinte linha de comando dentro da pasta do seu projeto:
+
+`expo install react-native-maps`
+
+Para ver um exemplo da aplicação pratica do react-native-maps em um projeto expo, clique aqui (Adicionar link).

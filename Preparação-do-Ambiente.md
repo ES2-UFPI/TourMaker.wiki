@@ -38,7 +38,7 @@ O Firebase é um banco de dados em nuvem que fornece inúmeras ferramentas para 
 * Serviços de gerenciamento de funções back-end em nuvem (Functions)
 * Um serviço de resolução de problemas com aprendizado de maquinas (Machine Learning)
 
-Para mais informações sobre o Firebase, consulte a [documentação do sistema] (https://firebase.google.com/docs/).
+Para mais informações sobre o Firebase, consulte a [documentação do sistema](https://firebase.google.com/docs/).
 
 Para o projeto, serão usados o Firebase Authentication e o Realtime Database.
 

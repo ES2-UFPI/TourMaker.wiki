@@ -19,7 +19,7 @@ OBS.: O uso do aplicativo Expo não é obrigatório, mas é recomendado, porque 
 
 Para instalar o sistema expo no seu computador use o seguinte comando:
 
-* -> `npm install --global expo-cli`
+* `npm install --global expo-cli`
 
 Para conferir se o sistema foi instalado corretamente, pode-se usar o comando `expo -v`, que deve retornar a versão do Expo-cli instalada.
 

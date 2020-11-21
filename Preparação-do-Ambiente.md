@@ -15,7 +15,7 @@ O funciona em forma de plataforma dupla: uma para desenvolvimento; outra para si
 
 OBS.: O uso do aplicativo Expo não é obrigatório, mas é recomendado, porque apesar de pode-se ver a simulação via navegador web, a exibição não é tão fiel quanto da própria fonte: um celular.
 
-Para mais informações sobre a plataforma, consulte a [documentação do sistema](https://docs.expo.io/)
+Para mais informações sobre a plataforma, consulte a [documentação do sistema](https://docs.expo.io/).
 
 # Expo-Cli
 
@@ -25,5 +25,23 @@ Para instalar o sistema expo no seu computador use o seguinte comando:
 
 Para conferir se o sistema foi instalado corretamente, pode-se usar o comando `expo -v`, que deve retornar a versão do Expo-cli instalada.
 
+Para ver o tutorial de como iniciar um projeto expo e fazer uma aplicação basica, [clique aqui](https://github.com/ES2-UFPI/TourMaker/wiki/Aplica%C3%A7%C3%A3o-B%C3%A1sica-com-Expo).
+
 # Firebase
+
+O Firebase é um banco de dados em nuvem que fornece inúmeras ferramentas para auxiliar no desenvolvimento de aplicações que requerem um banco de dados. Ele fornece serviços para:
+* A rápida e segura manipulação de contas (Firebase Authentication)
+* Um serviço padrão de armazenamento de dados (Cloud Firestore)
+* Um banco de dados que fornece funções de atualização em tempo real (Realtime Database) 
+* Um serviço de armazenamento de arquivos complexos como imagens, vídeos e audios (Storage)
+* Serviços de hosting de aplicações web (Hosting)
+* Serviços de gerenciamento de funções back-end em nuvem (Functions)
+* Um serviço de resolução de problemas com aprendizado de maquinas (Machine Learning)
+
+Para mais informações sobre o Firebase, consulte a [documentação do sistema] (https://firebase.google.com/docs/).
+
+Para o projeto, serão usados o Firebase Authentication e o Realtime Database.
+
+Para incluir o Firebase no seu projeto expo, execute a seguinte linha de comando na pasta de seu projeto: `expo install firebase`
+
 # Google-Maps

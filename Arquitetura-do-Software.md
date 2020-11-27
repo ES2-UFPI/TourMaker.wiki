@@ -1,5 +1,7 @@
 ### Visão Geral
-TODO
+![Visão de 3 camadas](https://imgur.com/a/h43UkWO)
+
+Escreva mais aqui
 
 ### Detalhamento dos módulos
 TODO

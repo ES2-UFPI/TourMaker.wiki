@@ -47,6 +47,10 @@ Para instalar o Async Storage no seu projeto react-native, use um dos seguintes 
 *`yarn add @react-native-async-storage/async-storage`.
 *`expo install @react-native-async-storage/async-storage`, para caso use Expo.
 
+Para mais informações sobre a plataforma, consulte a [documentação do sistema](https://react-native-async-storage.github.io/async-storage/).
+
+Para ver o tutorial de como adicionar o Async Storage no seu projeto Expo, [clique aqui](https://github.com/ES2-UFPI/TourMaker/wiki/Aplica%C3%A7%C3%A3o-B%C3%A1sica-Expo-com-Async-Storage).
+
 # Firebase
 
 O Firebase é um banco de dados em nuvem que fornece inúmeras ferramentas para auxiliar no desenvolvimento de aplicações que requerem um banco de dados. Ele fornece serviços para:

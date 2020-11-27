@@ -35,6 +35,18 @@ Para iniciar o servidor de desenvolvimento, abra o prompt de comando na pasta do
 
 Para ver o tutorial de como iniciar um projeto expo e fazer uma aplicação básica, [clique aqui](https://github.com/ES2-UFPI/TourMaker/wiki/Aplica%C3%A7%C3%A3o-B%C3%A1sica-com-Expo).
 
+# Async Storage
+
+O Async Storage é uma ferramenta para React-Native que permite fazer gerenciamento local de dados a longo prazo. Ele permite:
+* Salvar dados de forma rápida e prática;
+* Recuperar os dados salvos previamente;
+* Manter esses dados entre seções de execução do aplicativo.
+
+Para instalar o Async Storage no seu projeto react-native, use um dos seguintes comandos:
+*`npm install @react-native-async-storage/async-storage`.
+*`yarn add @react-native-async-storage/async-storage`.
+*`expo install @react-native-async-storage/async-storage`, para caso use Expo.
+
 # Firebase
 
 O Firebase é um banco de dados em nuvem que fornece inúmeras ferramentas para auxiliar no desenvolvimento de aplicações que requerem um banco de dados. Ele fornece serviços para:

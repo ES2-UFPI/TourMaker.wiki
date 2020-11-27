@@ -7,5 +7,3 @@ Abaixo temos alguns tutoriais de como preparação o ambiente de programação e
 [Preparação de Ambiente](https://github.com/ES2-UFPI/TourMaker/wiki/Prepara%C3%A7%C3%A3o-do-Ambiente)
 
 Aplicativo de React-Native via Expo
-
-Tutoriais

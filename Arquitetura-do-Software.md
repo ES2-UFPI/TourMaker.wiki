@@ -5,4 +5,4 @@ TODO
 TODO
 
 ### Diagrama de implantação
-TODO
+![Diagrama de implantação](https://i.imgur.com/YTjyY8i.png)

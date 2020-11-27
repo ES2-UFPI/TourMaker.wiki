@@ -43,9 +43,9 @@ O Async Storage é uma ferramenta para React-Native que permite fazer gerenciame
 * Manter esses dados entre seções de execução do aplicativo.
 
 Para instalar o Async Storage no seu projeto react-native, use um dos seguintes comandos:
-*`npm install @react-native-async-storage/async-storage`.
-*`yarn add @react-native-async-storage/async-storage`.
-*`expo install @react-native-async-storage/async-storage`, para caso use Expo.
+* `npm install @react-native-async-storage/async-storage`.
+* `yarn add @react-native-async-storage/async-storage`.
+* `expo install @react-native-async-storage/async-storage`, para caso use Expo.
 
 Para mais informações sobre a plataforma, consulte a [documentação do sistema](https://react-native-async-storage.github.io/async-storage/).
 

@@ -1,5 +1,5 @@
 ### Visão Geral
-![Visão de 3 camadas](https://imgur.com/a/h43UkWO)
+![Visão de 3 camadas](https://i.imgur.com/WG9LiQk.png)
 
 Escreva mais aqui
 

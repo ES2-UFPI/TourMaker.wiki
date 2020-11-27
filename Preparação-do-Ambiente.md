@@ -49,7 +49,7 @@ Para instalar o Async Storage no seu projeto react-native, use um dos seguintes 
 
 Para mais informações sobre a plataforma, consulte a [documentação do sistema](https://react-native-async-storage.github.io/async-storage/).
 
-Para ver o tutorial de como adicionar o Async Storage no seu projeto Expo, [clique aqui](https://github.com/ES2-UFPI/TourMaker/wiki/Aplica%C3%A7%C3%A3o-B%C3%A1sica-Expo-com-Async-Storage).
+Para ver um exemplo da aplicação pratica das funcionalidades do Async Storage em um projeto expo, [clique aqui](https://github.com/ES2-UFPI/TourMaker/wiki/Aplica%C3%A7%C3%A3o-B%C3%A1sica-Expo-com-Async-Storage).
 
 # Firebase
 

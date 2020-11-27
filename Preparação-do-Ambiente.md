@@ -8,7 +8,9 @@ Para os usuários de dispositivos Mac, também será necessário instalar o [Wat
 
 # Expo
 
-O funciona em forma de plataforma dupla: uma para desenvolvimento; outra para simulação.
+O Expo é uma ferramenta para auxilio de desenvolvimento em Raect-Native
+
+O Expo funciona em forma de plataforma dupla: uma para desenvolvimento; outra para simulação.
 
 * -> O Explo-Cli é usado na maquina onde se encontra o ambiente de desenvolvimento.
 * -> O aplicativo Expo, disponível tanto para Android como para IOS, usado na construção e simulação do aplicativo enquanto o mesmo está sendo desenvolvido. (O aplicativo pode ser encontrado na [PlayStore](https://play.google.com/store/apps/details?id=host.exp.exponent) ou na [App Store](https://itunes.com/apps/exponent))

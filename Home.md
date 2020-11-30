@@ -16,3 +16,6 @@ Abaixo temos alguns tutoriais de como preparação o ambiente de programação e
 [Aplicativo Expo com React Native Maps](https://github.com/ES2-UFPI/TourMaker/wiki/Aplica%C3%A7%C3%A3o-Expo-com-React-Native-Maps)
 
 ### [Arquitetura do software](https://github.com/ES2-UFPI/TourMaker/wiki/Arquitetura-do-Software)
+
+### [Backlog do Produto](https://docs.google.com/spreadsheets/d/1B1B_GHLg0QJkx_VM5UjX3KjK6z1-Wc_7V0mGQTWdRR4/edit?usp=sharing)
+

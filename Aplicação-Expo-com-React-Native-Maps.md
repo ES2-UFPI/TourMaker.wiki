@@ -6,4 +6,4 @@
 
 
 ## Link
-[Video](https://www.youtube.com/watch?v=GLCVKzwxEgo)
+[Tutorial do React Native Maps em vídeo](https://www.youtube.com/watch?v=GLCVKzwxEgo)

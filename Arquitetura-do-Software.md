@@ -7,9 +7,9 @@ Escreva mais aqui
 #### Camada de Negócio
  Aqui vai as ...
 #### Camada de Dados
- Aqui vai as ...
+  Nessa camada serão armazenadas as informações dos usuários e dos pontos de interesse e essas informações serão utilizada pela Camada de Negócios que será responsável por exibir as informações na Camada de Apresentação. O Banco de dados utilizado será o Firebase, além de termos armazenamento local utilizando a tecnologia AsyncStorage. Além disso, também será usada ... (Maps)
 ### Detalhamento dos módulos
 TODO
 
 ### Diagrama de implantação
-![Diagrama de implantação](https://imgur.com/a/ioii0Jx)
+![Diagrama de implantação](https://imgur.com/AR7uZqS.png)

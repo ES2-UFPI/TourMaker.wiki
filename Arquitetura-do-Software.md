@@ -1,5 +1,5 @@
 ### Visão Geral
-![Visão de 3 camadas](https://i.imgur.com/WG9LiQk.png)
+![Visão de 3 camadas](https://imgur.com/KdNL8jC.png)
 
 Escreva mais aqui
 #### Camada do Cliente

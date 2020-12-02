@@ -1,7 +1,6 @@
 ### Visão Geral
 ![Visão de 3 camadas](https://imgur.com/KdNL8jC.png)
 
-Escreva mais aqui
 #### Camada do Cliente
  Interface do Usuário onde permite que acessar as funções do aplicativo. Nessa camada será desenvolvido uma aplicação mobile usando JavaScript, React Native e Expo
 #### Camada de Negócio

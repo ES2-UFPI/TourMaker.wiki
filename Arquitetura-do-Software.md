@@ -12,4 +12,4 @@ Escreva mais aqui
 TODO
 
 ### Diagrama de implantação
-![Diagrama de implantação](https://i.imgur.com/YTjyY8i.png)
+![Diagrama de implantação](https://imgur.com/a/ioii0Jx)

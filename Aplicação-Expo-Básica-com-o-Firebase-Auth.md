@@ -2,4 +2,8 @@ O Firebase Authentication fornece serviços de back-end, SDKs fáceis de usar e 
 
 O Firebase Authentication é estreitamente integrado a outros serviços do Firebase e aproveita os padrões do setor, como OAuth 2.0 e OpenID Connect, para que possa ser facilmente integrado ao seu back-end personalizado.
 
-Temos um tutorial de como [usar o firebase auth para autenticar usuários com a conta google no expo](https://www.youtube.com/watch?v=yXUaC_cQU9M).
+Temos logo abaixo um tutorial de como usar o firebase auth para autenticar usuários com a conta google no expo.
+
+## Link
+
+[Usando o firebase auth para autenticar usuários com a conta google no expo - por Givaneide Sousa](youtube.com/video/yXUaC_cQU9M)

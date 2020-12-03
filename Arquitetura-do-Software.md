@@ -32,6 +32,6 @@ O gerenciamento dos pontos para a geração das rotas, assim como todo o gerenci
   O Singleton especifica que apenas uma instância da classe pode existir, e esta será utilizada por toda a aplicação. Dessa forma temos apenas um ponto de acesso central a esta instância da classe. No caso desse programa existira apenas uma classe para gerenciar as conexões entre a camada de negocios e a camada de dados.
 
 ### Diagrama de Classe
-
+![Diagrama de Classe](https://imgur.com/0vJHUWc.png)
 ## Diagrama de implantação
 ![Diagrama de implantação](https://imgur.com/AR7uZqS.png)

@@ -1,3 +1,22 @@
+# Histórico de revisões deste documento
+
+<table>
+<tr>
+<td>Data</td>
+<td>Versão</td>
+<td>Descrição</td>
+<td>Ator</td>
+</tr>
+<tbody>
+<tr>
+<td>05/12/2020</td>
+<td>0.1</td>
+<td>Definição da primeira iteração</td>
+<td>Mayron Moura Soares Júnior</td>
+</tr>
+</tbody>
+</table>
+
 # 1º Iteração
 
 ## Informações do sprint
@@ -13,7 +32,7 @@
 </tr>
 <tr>
 <td>Total de Pontos</td>
-<td>TBD</td>
+<td>23</td>
 </tr>
 <tr>
 <td>Duração</td>
@@ -21,7 +40,7 @@
 </tr>
 <tr>
 <td>Líder</td>
-<td><a href="">@TBD</a></td>
+<td><a href="https://github.com/Marcus-W-Rocha">@Marcus</a></td>
 </tr>
 </tbody>
 </table>
@@ -37,7 +56,7 @@
 <tbody>
 <tr>
 <td>Criar template inicial do projeto</td>
-<td>4</td>
+<td>5</td>
 <td><a href="https://github.com/mayronjr">@Mayronjr</a></td>
 </tr>
 <tr>
@@ -47,27 +66,27 @@
 </tr>
 <tr>
 <td>Interface de seleção de interesse</td>
-<td>2</td>
+<td>3</td>
 <td><a href="https://github.com/gsnf">@GilSousa</a></td>
 </tr>
 <tr>
 <td>Mineração de PDI para Roteiro Automatico</td>
-<td>4</td>
+<td>5</td>
 <td><a href="https://github.com/metangross">@Anderson</a></td>
 </tr>
 <tr>
 <td>Geração de Roteiro Manual</td>
-<td>2</td>
+<td>3</td>
 <td><a href="https://github.com/Marcus-W-Rocha">@Marcus</a></td>
 </tr>
 <tr>
 <td>Gerenciamento de Roteiro</td>
-<td>2</td>
+<td>3</td>
 <td><a href="https://github.com/Marcus-W-Rocha">@Marcus</a></td>
 </tr>
 <tr>
 <td>Localização de PDIs próximos</td>
-<td>2</td>
+<td>3</td>
 <td><a href="https://github.com/gsnf">@GilSousa</a></td>
 </tr>
 </tbody>

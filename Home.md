@@ -19,3 +19,4 @@ Abaixo temos alguns tutoriais de como preparação o ambiente de programação e
 
 ### [Backlog do Produto](https://docs.google.com/spreadsheets/d/1B1B_GHLg0QJkx_VM5UjX3KjK6z1-Wc_7V0mGQTWdRR4/edit?usp=sharing)
 
+### [Plano de Iterações](https://github.com/ES2-UFPI/TourMaker/wiki/Plano-de-Itera%C3%A7%C3%B5es)

@@ -43,32 +43,32 @@
 <tr>
 <td>Integração da API do Maps com o projeto</td>
 <td>1</td>
-<td></td>
+<td><a href="https://github.com/metangross">@Anderson</a></td>
 </tr>
 <tr>
 <td>Interface de seleção de interesse</td>
 <td>2</td>
-<td></td>
+<td><a href="https://github.com/gsnf">@GilSousa</a></td>
 </tr>
 <tr>
 <td>Mineração de PDI para Roteiro Automatico</td>
 <td>4</td>
-<td></td>
+<td><a href="https://github.com/metangross">@Anderson</a></td>
 </tr>
 <tr>
 <td>Geração de Roteiro Manual</td>
 <td>2</td>
-<td></td>
+<td><a href="https://github.com/Marcus-W-Rocha">@Marcus</a></td>
 </tr>
 <tr>
 <td>Gerenciamento de Roteiro</td>
 <td>2</td>
-<td></td>
+<td><a href="https://github.com/Marcus-W-Rocha">@Marcus</a></td>
 </tr>
 <tr>
 <td>Localização de PDIs próximos</td>
 <td>2</td>
-<td></td>
+<td><a href="https://github.com/gsnf">@GilSousa</a></td>
 </tr>
 </tbody>
 </table>

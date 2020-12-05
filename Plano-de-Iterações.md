@@ -25,3 +25,50 @@
 </tr>
 </tbody>
 </table>
+
+## Estorias do Sprint
+
+<table>
+<tr>
+<td>Casos de Uso</td>
+<td>Pontos</td>
+<td>Responsável</td>
+</tr>
+<tbody>
+<tr>
+<td>Criar template inicial do projeto</td>
+<td>4</td>
+<td><a href="https://github.com/mayronjr">@Mayronjr</a></td>
+</tr>
+<tr>
+<td>Integração da API do Maps com o projeto</td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Interface de seleção de interesse</td>
+<td>2</td>
+<td></td>
+</tr>
+<tr>
+<td>Mineração de PDI para Roteiro Automatico</td>
+<td>4</td>
+<td></td>
+</tr>
+<tr>
+<td>Geração de Roteiro Manual</td>
+<td>2</td>
+<td></td>
+</tr>
+<tr>
+<td>Gerenciamento de Roteiro</td>
+<td>2</td>
+<td></td>
+</tr>
+<tr>
+<td>Localização de PDIs próximos</td>
+<td>2</td>
+<td></td>
+</tr>
+</tbody>
+</table>

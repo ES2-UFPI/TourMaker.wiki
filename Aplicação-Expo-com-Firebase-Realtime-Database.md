@@ -5,4 +5,4 @@ No Firebase Realtime Database é possível criar aplicativos avançados e colabo
 Abaixo temos um tutorial de como fazer uma aplicação básica com Expo usando o Firebase Realtime Database
 ## Link
 
-[Tutorial Firebase com Expo - por Marcus Rocha](https://www.youtube.com/watch?v=yXUaC_cQU9M&ab_channel=gilsousaUFPI)
+[Tutorial Firebase com Expo - por Marcus Rocha](https://youtu.be/JRwJbvKKJpA)

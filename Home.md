@@ -11,7 +11,9 @@ Abaixo temos alguns tutoriais de como preparação o ambiente de programação e
 
 [Aplicativo Expo com Async Storage](https://github.com/ES2-UFPI/TourMaker/wiki/Aplica%C3%A7%C3%A3o-B%C3%A1sica-Expo-com-Async-Storage)
 
-[Aplicativo Expo com Firebase](https://github.com/ES2-UFPI/TourMaker/wiki/Aplica%C3%A7%C3%A3o-Expo-com-Firebase)
+[Aplicativo Expo com Firebase Auth](https://github.com/ES2-UFPI/TourMaker/wiki/Aplica%C3%A7%C3%A3o-Expo-B%C3%A1sica-com-o-Firebase-Auth)
+
+[Aplicativo Expo com Firebase Realtime Database](https://github.com/ES2-UFPI/TourMaker/wiki/Aplica%C3%A7%C3%A3o-Expo-com-Firebase-Realtime-Database)
 
 [Aplicativo Expo com React Native Maps](https://github.com/ES2-UFPI/TourMaker/wiki/Aplica%C3%A7%C3%A3o-Expo-com-React-Native-Maps)
 

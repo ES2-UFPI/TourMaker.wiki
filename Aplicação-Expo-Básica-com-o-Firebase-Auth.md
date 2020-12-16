@@ -6,4 +6,4 @@ Temos logo abaixo um tutorial de como usar o firebase auth para autenticar usuá
 
 ## Link
 
-[Usando o firebase auth para autenticar usuários com a conta google no expo - por Gilvaneide Sousa](youtube.com/video/yXUaC_cQU9M)
+[Usando o firebase auth para autenticar usuários com a conta google no expo - por Gilvaneide Sousa](https://www.youtube.com/watch?v=yXUaC_cQU9M&ab_channel=gilsousaUFPI)

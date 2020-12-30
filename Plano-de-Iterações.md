@@ -14,6 +14,12 @@
 <td>Definição da primeira iteração</td>
 <td>Mayron Moura Soares Júnior</td>
 </tr>
+<tr>
+<td>30/12/2020</td>
+<td>0.2</td>
+<td>Adição de Avaliação/Preparação para sprint review</td>
+<td>Marcus Wellisson da Rocha Barros</td>
+</tr>
 </tbody>
 </table>
 
@@ -93,6 +99,7 @@
 </table>
 
 ## Avaliação do Time
+
 <table>
 <tr>
 <td>Integrante</td>
@@ -120,3 +127,32 @@
 <td>Todas atividades atribuidas foram desenvolvidas</td>
 <td>1</td>
 </tr>
+</table>
+
+## Sprint Review
+[Link para apresentação Sprint Review](https://docs.google.com/presentation/d/1UfLBe0I9Rv_DRxPp2idnwWPJaT4mFH2BfvNpfoUCxHQ/edit?usp=sharing)
+
+### O que foi planejado?
+- Criação de template incial 
+- Integração da API do Maps com o projeto
+- Interface de Seleção de Interesses
+- Mineração de PDI para Roteiro Automatico
+- Geração de Roteiro Manual
+- Gerenciamento de Roteiro
+- Localização de PDIs próximas
+
+### O que faltou ser implementado?
+- Todas as atividades foram implementadas
+
+## Sprint Retrospective
+### Problemas
+- Falta de dominio das tecnologias
+- Falta de experiencia em planejamento de projeto
+- Imprevistos pessoais
+- Erro na avaliação da dificuldade de certas tarefas
+- EAD
+
+### Ações Futuras
+- Implementar padrão de projeto factory
+- Familiarizar o membros com as tecnologias
+- Melhorar a avaliação da dificuldade das tarefas

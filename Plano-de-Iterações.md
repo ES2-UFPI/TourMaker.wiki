@@ -96,22 +96,27 @@
 <table>
 <tr>
 <td>Integrante</td>
+<td>Desempenho</td>
 <td>Pontos</td>
 </tr>
 <tbody>
 <tr>
 <td><a href="https://github.com/metangross">@Anderson</a></td>
+<td>Todas atividades atribuidas foram desenvolvidas</td>
 <td>1</td>
 </tr>
 <tr>
 <td><a href="https://github.com/gsnf">@GilSousa</a></td>
+<td>Todas atividades atribuidas foram desenvolvidas</td>
 <td>1</td>
 </tr>
 <tr>
 <td><a href="https://github.com/Marcus-W-Rocha">@Marcus</a></td>
+<td>Todas atividades atribuidas foram desenvolvidas</td>
 <td>1</td>
 </tr>
 <tr>
 <td><a href="https://github.com/mayronjr">@Mayronjr</a></td>
+<td>Todas atividades atribuidas foram desenvolvidas</td>
 <td>1</td>
 </tr>

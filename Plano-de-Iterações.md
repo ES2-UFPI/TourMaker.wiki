@@ -91,3 +91,27 @@
 </tr>
 </tbody>
 </table>
+
+## Avaliação do Time
+<table>
+<tr>
+<td>Integrante</td>
+<td>Pontos</td>
+</tr>
+<tbody>
+<tr>
+<td><a href="https://github.com/metangross">@Anderson</a></td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://github.com/gsnf">@GilSousa</a></td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Marcus-W-Rocha">@Marcus</a></td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="https://github.com/mayronjr">@Mayronjr</a></td>
+<td>1</td>
+</tr>

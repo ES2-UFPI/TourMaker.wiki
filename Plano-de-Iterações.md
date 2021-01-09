@@ -51,7 +51,7 @@
 </tbody>
 </table>
 
-## Estorias do Sprint
+## Estórias do Sprint
 
 <table>
 <tr>
@@ -130,7 +130,7 @@
 </table>
 
 ## Sprint Review
-[Link para apresentação Sprint Review](https://docs.google.com/presentation/d/1UfLBe0I9Rv_DRxPp2idnwWPJaT4mFH2BfvNpfoUCxHQ/edit?usp=sharing)
+[Link para apresentação Sprint Review](https://drive.google.com/file/d/1j5hcc1zA76YcVNouTi7bovBtBi3bawDq/view)
 
 ### O que foi planejado?
 - Criação de template incial 
@@ -150,9 +150,55 @@
 - Falta de experiencia em planejamento de projeto
 - Imprevistos pessoais
 - Erro na avaliação da dificuldade de certas tarefas
-- EAD
+- Distanciamento Social
 
 ### Ações Futuras
 - Implementar padrão de projeto factory
 - Familiarizar o membros com as tecnologias
 - Melhorar a avaliação da dificuldade das tarefas
+
+# 2º Iteração
+
+## Informações do sprint
+<table>
+<tbody>
+<tr>
+<td>Data de Início</td>
+<td>11/01/2021</td>
+</tr>
+<tr>
+<td>Data de Término</td>
+<td>20/01/2021</td>
+</tr>
+<tr>
+<td>Total de Pontos</td>
+<td>TBD</td>
+</tr>
+<tr>
+<td>Duração</td>
+<td>9 dias</td>
+</tr>
+<tr>
+<td>Líder</td>
+<td><a href="https://github.com/metangross">@Anderson</a></td>
+</tr>
+</tbody>
+</table>
+
+## Estórias do Sprint
+
+<table>
+<tr>
+<td>Casos de Uso</td>
+<td>Pontos</td>
+<td>Responsável</td>
+</tr>
+<tbody>
+<tr>
+<td>Estória</td>
+<td>5</td>
+<td><a href="https://github.com/">@Responsável</a></td>
+</tr>
+
+</tbody>
+</table>

@@ -195,8 +195,38 @@
 </tr>
 <tbody>
 <tr>
-<td>Estória</td>
-<td>5</td>
+<td>Criação de Tela de informação de PDI </td>
+<td>TBD</td>
+<td><a href="https://github.com/">@Responsável</a></td>
+</tr>
+<tr>
+<td>Criação do Banco de Dados utilizando Firebase</td>
+<td>TBD</td>
+<td><a href="https://github.com/">@Responsável</a></td>
+</tr>
+<tr>
+<td>Criação das tabelas de Avaliação, Comentários e Usuário no Banco de Dados</td>
+<td>TBD</td>
+<td><a href="https://github.com/">@Responsável</a></td>
+</tr>
+<tr>
+<td>Tela de Criação de Comentário e Avaliação</td>
+<td>TBD</td>
+<td><a href="https://github.com/">@Responsável</a></td>
+</tr>
+<tr>
+<td>Edição e Exclusao de Comentário e Avaliação</td>
+<td>TBD</td>
+<td><a href="https://github.com/">@Responsável</a></td>
+</tr>
+<tr>
+<td>Mudança na heurística de seleção de PDI no roteiro automático</td>
+<td>TBD</td>
+<td><a href="https://github.com/">@Responsável</a></td>
+</tr>
+<tr>
+<td>Correção do Bug de Exibição dos PDI próximos</td>
+<td>TBD</td>
 <td><a href="https://github.com/">@Responsável</a></td>
 </tr>
 

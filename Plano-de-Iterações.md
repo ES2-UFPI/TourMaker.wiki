@@ -20,6 +20,12 @@
 <td>Adição de Avaliação/Preparação para sprint review</td>
 <td>Marcus Wellisson da Rocha Barros</td>
 </tr>
+<tr>
+<td>09/01/2021</td>
+<td>0.3</td>
+<td>Definição da segunda iteração</td>
+<td>Anderson Thyago de Jesus Carvalho Baptista</td>
+</tr>
 </tbody>
 </table>
 
@@ -172,7 +178,7 @@
 </tr>
 <tr>
 <td>Total de Pontos</td>
-<td>TBD</td>
+<td>20</td>
 </tr>
 <tr>
 <td>Duração</td>
@@ -196,39 +202,33 @@
 <tbody>
 <tr>
 <td>Criação de Tela de informação de PDI </td>
-<td>TBD</td>
-<td><a href="https://github.com/">@Responsável</a></td>
+<td>3</td>
+<td><a href="https://github.com/metangross">@Anderson</a></td>
 </tr>
 <tr>
 <td>Criação do Banco de Dados utilizando Firebase</td>
-<td>TBD</td>
-<td><a href="https://github.com/">@Responsável</a></td>
+<td>1</td>
+<td><a href="https://github.com/Marcus-W-Rocha">@Marcus</a></td>
 </tr>
 <tr>
 <td>Criação das tabelas de Avaliação, Comentários e Usuário no Banco de Dados</td>
-<td>TBD</td>
-<td><a href="https://github.com/">@Responsável</a></td>
+<td>3</td>
+<td><a href="https://github.com/Marcus-W-Rocha">@Marcus</a></td>
 </tr>
 <tr>
 <td>Tela de Criação de Comentário e Avaliação</td>
-<td>TBD</td>
-<td><a href="https://github.com/">@Responsável</a></td>
+<td>3</td>
+<td><a href="https://github.com/metangross">@Anderson</a></td>
 </tr>
-<tr>
-<td>Edição e Exclusao de Comentário e Avaliação</td>
-<td>TBD</td>
-<td><a href="https://github.com/">@Responsável</a></td>
-</tr>
-<tr>
+
 <td>Mudança na heurística de seleção de PDI no roteiro automático</td>
-<td>TBD</td>
-<td><a href="https://github.com/">@Responsável</a></td>
+<td>5</td>
+<td><a href="https://github.com/gsnf">@GilSousa</a></td>
 </tr>
 <tr>
 <td>Correção do Bug de Exibição dos PDI próximos</td>
-<td>TBD</td>
-<td><a href="https://github.com/">@Responsável</a></td>
+<td>5</td>
+<td><a href="https://github.com/mayronjr">@Mayronjr</a></td>
 </tr>
-
 </tbody>
 </table>

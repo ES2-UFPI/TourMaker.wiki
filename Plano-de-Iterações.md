@@ -26,6 +26,12 @@
 <td>Definição da segunda iteração</td>
 <td>Anderson Thyago de Jesus Carvalho Baptista</td>
 </tr>
+<tr>
+<td>11/01/2021</td>
+<td>0.31</td>
+<td>Atualização da segunda iteração</td>
+<td>Anderson Thyago de Jesus Carvalho Baptista</td>
+</tr>
 </tbody>
 </table>
 
@@ -198,37 +204,37 @@
 <td>Casos de Uso</td>
 <td>Pontos</td>
 <td>Responsável</td>
+<td>Issues Relacionadas</td>
 </tr>
 <tbody>
 <tr>
-<td>Criação de Tela de informação de PDI </td>
+<td>Exibir informações detalhadas dos PDIs </td>
 <td>3</td>
 <td><a href="https://github.com/metangross">@Anderson</a></td>
+<td><a href="https://github.com/ES2-UFPI/TourMaker/issues/28">#28</a></td>
 </tr>
 <tr>
-<td>Criação do Banco de Dados utilizando Firebase</td>
-<td>1</td>
-<td><a href="https://github.com/Marcus-W-Rocha">@Marcus</a></td>
-</tr>
-<tr>
-<td>Criação das tabelas de Avaliação, Comentários e Usuário no Banco de Dados</td>
-<td>3</td>
-<td><a href="https://github.com/Marcus-W-Rocha">@Marcus</a></td>
-</tr>
-<tr>
-<td>Tela de Criação de Comentário e Avaliação</td>
+<td>Permitir o usuário postar comentários e avaliações</td>
 <td>3</td>
 <td><a href="https://github.com/metangross">@Anderson</a></td>
+<td><a href="https://github.com/ES2-UFPI/TourMaker/issues/32">#32</a></td>
 </tr>
-
-<td>Mudança na heurística de seleção de PDI no roteiro automático</td>
+<tr>
+<td>Permitir os usuários salvarem os comentários e avaliações para futura visualização</td>
+<td>4</td>
+<td><a href="https://github.com/Marcus-W-Rocha">@Marcus</a></td>
+<td><a href="https://github.com/ES2-UFPI/TourMaker/issues/30">#30</a>, <a href="https://github.com/ES2-UFPI/TourMaker/issues/31">#31</a></td>
+</tr>
+<td>Mudança no método de criação do roteiro automático</td>
 <td>5</td>
 <td><a href="https://github.com/gsnf">@GilSousa</a></td>
+<td><a href="https://github.com/ES2-UFPI/TourMaker/issues/33">#33</a></td>
 </tr>
 <tr>
 <td>Correção do Bug de Exibição dos PDI próximos</td>
 <td>5</td>
 <td><a href="https://github.com/mayronjr">@Mayronjr</a></td>
+<td><a href="https://github.com/ES2-UFPI/TourMaker/issues/29">#29</a></td>
 </tr>
 </tbody>
 </table>

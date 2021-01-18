@@ -238,3 +238,63 @@
 </tr>
 </tbody>
 </table>
+
+## Avaliação do Time
+
+<table>
+<tr>
+<td>Integrante</td>
+<td>Desempenho</td>
+<td>Pontos</td>
+</tr>
+<tbody>
+<tr>
+<td><a href="https://github.com/metangross">@Anderson</a></td>
+<td>TBD</td>
+<td>TBD</td>
+</tr>
+<tr>
+<td><a href="https://github.com/gsnf">@GilSousa</a></td>
+<td>TBD</td>
+<td>TBD</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Marcus-W-Rocha">@Marcus</a></td>
+<td>TBD</td>
+<td>TBD</td>
+</tr>
+<tr>
+<td><a href="https://github.com/mayronjr">@Mayronjr</a></td>
+<td>TBD</td>
+<td>TBD</td>
+</tr>
+</table>
+
+## Sprint Review
+[Link para apresentação Sprint Review](https://drive.google.com/file/d/1j5hcc1zA76YcVNouTi7bovBtBi3bawDq/view)
+
+### O que foi planejado?
+- 
+-
+-
+-
+
+### O que faltou ser implementado?
+- 
+-
+-
+
+## Sprint Retrospective
+### Problemas
+-
+-
+-
+-
+-
+
+
+### Ações Futuras
+-
+-
+-
+-

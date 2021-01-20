@@ -277,7 +277,7 @@
 </table>
 
 ## Sprint Review
-[Link para apresentação Sprint Review](https://drive.google.com/file/d/1j5hcc1zA76YcVNouTi7bovBtBi3bawDq/view)
+[Link para apresentação Sprint Review](https://docs.google.com/presentation/d/1SinQzRP7tc2Di4cQ_dmEBBx93rcLIk6vNEfadVAHKaA/edit?usp=sharing)
 
 ### O que foi planejado?
 - Exibir as descrições de um PDI especifico

@@ -298,3 +298,4 @@
 ### Ações Futuras
 - Mudança no método de revisão para futuras pull requests.
 - Trocar o padrão de projeto Factory Method pelo Facade e implementar-lo
+- Adicionar modo de seleção dos PDIs quando criar Roteiro Automatico

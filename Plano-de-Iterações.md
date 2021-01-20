@@ -32,6 +32,12 @@
 <td>Atualização da segunda iteração</td>
 <td>Anderson Thyago de Jesus Carvalho Baptista</td>
 </tr>
+<tr>
+<td>19/01/2021</td>
+<td>0.4</td>
+<td>Review e Retrospective Iteração 2</td>
+<td>Anderson Thyago de Jesus Carvalho Baptista</td>
+</tr>
 </tbody>
 </table>
 
@@ -250,23 +256,23 @@
 <tbody>
 <tr>
 <td><a href="https://github.com/metangross">@Anderson</a></td>
-<td>TBD</td>
-<td>TBD</td>
+<td>Todas atividades atribuidas foram desenvolvidas</td>
+<td>1</td>
 </tr>
 <tr>
 <td><a href="https://github.com/gsnf">@GilSousa</a></td>
-<td>TBD</td>
-<td>TBD</td>
+<td>Todas atividades atribuidas foram desenvolvidas</td>
+<td>1</td>
 </tr>
 <tr>
 <td><a href="https://github.com/Marcus-W-Rocha">@Marcus</a></td>
-<td>TBD</td>
-<td>TBD</td>
+<td>Todas atividades atribuidas foram desenvolvidas</td>
+<td>1</td>
 </tr>
 <tr>
 <td><a href="https://github.com/mayronjr">@Mayronjr</a></td>
-<td>TBD</td>
-<td>TBD</td>
+<td>Todas atividades atribuidas foram desenvolvidas</td>
+<td>1</td>
 </tr>
 </table>
 
@@ -274,27 +280,21 @@
 [Link para apresentação Sprint Review](https://drive.google.com/file/d/1j5hcc1zA76YcVNouTi7bovBtBi3bawDq/view)
 
 ### O que foi planejado?
-- 
--
--
--
+- Exibir as descrições de um PDI especifico
+- Permitir o usuário avaliar um PDI e postar um comentário se quiser
+- Armazenar a avaliação e um comentário para futura visualização
+- Mudança no método de criação de roteiro automático
+- Corrigir o bug de exibição de PDIs próximos
 
 ### O que faltou ser implementado?
-- 
--
--
+- Todas as atividades foram implementadas
 
 ## Sprint Retrospective
 ### Problemas
--
--
--
--
--
-
+- Imprevistos pessoais (Problemas com energia e internet)
+- Erro na avaliação da dificuldade de certas tarefas, menor que na primeira iteração
+- Distânciamento social
 
 ### Ações Futuras
--
--
--
--
+- Mudança no método de revisão para futuras pull requests.
+- Trocar o padrão de projeto Factory Method pelo Facade e implementar-lo

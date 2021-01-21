@@ -38,6 +38,12 @@
 <td>Review e Retrospective Iteração 2</td>
 <td>Anderson Thyago de Jesus Carvalho Baptista</td>
 </tr>
+<tr>
+<td>20/01/2021</td>
+<td>0.5</td>
+<td>Definição da terceira iteração</td>
+<td>Mayron Moura Soares Júnior</td>
+</tr>
 </tbody>
 </table>
 
@@ -299,3 +305,113 @@
 - Mudança no método de revisão para futuras pull requests.
 - Trocar o padrão de projeto Factory Method pelo Facade e implementar-lo
 - Adicionar modo de seleção dos PDIs quando criar Roteiro Automatico
+
+# 3º Iteração
+
+## Informações do sprint
+<table>
+<tbody>
+<tr>
+<td>Data de Início</td>
+<td>25/01/2021</td>
+</tr>
+<tr>
+<td>Data de Término</td>
+<td>01/02/2021</td>
+</tr>
+<tr>
+<td>Total de Pontos</td>
+<td>11</td>
+</tr>
+<tr>
+<td>Duração</td>
+<td>7 dias</td>
+</tr>
+<tr>
+<td>Líder</td>
+<td><a href="https://github.com/mayronjr">@Mayronjr</a></td>
+</tr>
+</tbody>
+</table>
+
+## Estórias do Sprint
+
+<table>
+<tr>
+<td>Casos de Uso</td>
+<td>Pontos</td>
+<td>Responsável</td>
+<td>Issues Relacionadas</td>
+</tr>
+<tbody>
+<tr>
+<td>Permitir ao usuário criar e entrar numa conta</td>
+<td>3</td>
+<td><a href="https://github.com/gsnf">@GilSousa</a>, <a href="https://github.com/mayronjr">@Mayronjr</a></td>
+<td><a href="https://github.com/ES2-UFPI/TourMaker/issues/54">#54</a></td>
+</tr>
+<tr>
+<td>Permitir ao usuário modificar e excluir os seus comentários</td>
+<td>2</td>
+<td><a href="https://github.com/Marcus-W-Rocha">@Marcus</a>, <a href="https://github.com/metangross">@Anderson</a></td>
+<td><a href="https://github.com/ES2-UFPI/TourMaker/issues/52">#52</a>, <a href="https://github.com/ES2-UFPI/TourMaker/issues/53">#53</a></td>
+</tr>
+<tr>
+<td>Permitir ao usuário salvar roteiros para futuro acesso</td>
+<td>3</td>
+<td><a href="https://github.com/Marcus-W-Rocha">@Marcus</a>, <a href="https://github.com/metangross">@Anderson</a></td>
+<td><a href="https://github.com/ES2-UFPI/TourMaker/issues/55">#55</a>, <a href="https://github.com/ES2-UFPI/TourMaker/issues/56">#56</a></td>
+</tr>
+<td>Correção do Bug de ordenação dos PDIs no roteiro automático</td>
+<td>3</td>
+<td><a href="https://github.com/mayronjr">@Mayronjr</a></td>
+<td><a href="https://github.com/ES2-UFPI/TourMaker/issues/42">#42</a></td>
+</tr>
+</tbody>
+</table>
+
+## Avaliação do Time
+
+<table>
+<tr>
+<td>Integrante</td>
+<td>Desempenho</td>
+<td>Pontos</td>
+</tr>
+<tbody>
+<tr>
+<td><a href="https://github.com/metangross">@Anderson</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/gsnf">@GilSousa</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Marcus-W-Rocha">@Marcus</a></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/mayronjr">@Mayronjr</a></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+
+## Sprint Review
+
+### O que foi planejado?
+-
+
+### O que faltou ser implementado?
+-
+
+## Sprint Retrospective
+### Problemas
+-
+
+### Ações Futuras
+-

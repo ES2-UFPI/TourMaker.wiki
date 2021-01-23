@@ -25,13 +25,15 @@ Adotada a arquitetura em camadas, mais especificamente em três camadas
 
 O gerenciamento dos pontos para a geração das rotas, assim como todo o gerenciamento de dados entre a camada de dados e a camada de negocios sera feita por meio do padrao de projeto Singleton para melhor organização dos dados.
 
-#### Facade Pattern
+## Padrões de Projeto
+
+### Facade Pattern
   O Padrão de projeto Facade (ou Fachada) é um padrão de design de software usado comumente com programação orientada a objetos. Este nome é uma analogia para uma fachada arquitetural. Um Facade é um objeto que provê uma interface simplificada para um corpo de código maior, como por exemplo, uma biblioteca de classes.
 
-#### Singleton 
+### Singleton 
   O Singleton especifica que apenas uma instância da classe pode existir, e esta será utilizada por toda a aplicação. Dessa forma temos apenas um ponto de acesso central a esta instância da classe. No caso desse programa existira apenas uma classe para gerenciar as conexões entre a camada de negocios e a camada de dados.
 
-### Diagrama de Classe
+## Diagrama de Classe
 ![Diagrama de Classe](https://imgur.com/0vJHUWc.png)
 ## Diagrama de implantação
 ![Diagrama de implantação](https://imgur.com/AR7uZqS.png)

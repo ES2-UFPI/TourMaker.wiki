@@ -44,6 +44,12 @@
 <td>Definição da terceira iteração</td>
 <td>Mayron Moura Soares Júnior</td>
 </tr>
+<tr>
+<td>25/01/2021</td>
+<td>0.51</td>
+<td>Adição de item para fazer</td>
+<td>Mayron Moura Soares Júnior</td>
+</tr>
 </tbody>
 </table>
 

@@ -362,10 +362,17 @@
 <td><a href="https://github.com/Marcus-W-Rocha">@Marcus</a>, <a href="https://github.com/metangross">@Anderson</a></td>
 <td><a href="https://github.com/ES2-UFPI/TourMaker/issues/55">#55</a>, <a href="https://github.com/ES2-UFPI/TourMaker/issues/56">#56</a></td>
 </tr>
+<tr>
 <td>Correção do Bug de ordenação dos PDIs no roteiro automático</td>
 <td>3</td>
 <td><a href="https://github.com/mayronjr">@Mayronjr</a></td>
 <td><a href="https://github.com/ES2-UFPI/TourMaker/issues/42">#42</a></td>
+</tr>
+<tr>
+<td>Permitir o usuário selecionar o modo de seleção de PDIs no Roteiro Automático</td>
+<td>2</td>
+<td><a href="https://github.com/gsnf">@GilSousa</a></td>
+<td><a href="https://github.com/ES2-UFPI/TourMaker/issues/60">#60</a></td>
 </tr>
 </tbody>
 </table>

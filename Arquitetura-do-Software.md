@@ -29,9 +29,25 @@ O gerenciamento dos pontos para a geração das rotas, assim como todo o gerenci
 
 ### Facade Pattern
   O Padrão de projeto Facade (ou Fachada) é um padrão de design de software usado comumente com programação orientada a objetos. Este nome é uma analogia para uma fachada arquitetural. Um Facade é um objeto que provê uma interface simplificada para um corpo de código maior, como por exemplo, uma biblioteca de classes.
+  Um exemplo de componente que usa o Facade é o CustomTable, que é forma uma tabela dependente dos dados que serão exibidos nela.
+![Código de exemplo do uso do Facade](https://media.discordapp.net/attachments/775719843931881513/804066872072208434/unknown.png)
+
+  Abaixo temos um uso dela em código e em execução.
+
+![Exemplo de aplicação do componente CustomTable](https://media.discordapp.net/attachments/775719843931881513/804065825484963911/unknown.png)
+
+![Exemplo 1](https://media.discordapp.net/attachments/775719843931881513/804066207707299850/unknown.png)
+![Exemplo 2](https://media.discordapp.net/attachments/775719843931881513/804066156478070804/unknown.png)
+
+  Links para componentes que usam o Facade:
+* [CustomButton](https://github.com/ES2-UFPI/TourMaker/blob/dev/Screens/ScreensModules/CustomButton.js)
+* [CustomTable](https://github.com/ES2-UFPI/TourMaker/blob/dev/Screens/ScreensModules/CustomTable.js)
+* [TableButton](https://github.com/ES2-UFPI/TourMaker/blob/dev/Screens/ScreensModules/TableButton.js)
 
 ### Singleton 
   O Singleton especifica que apenas uma instância da classe pode existir, e esta será utilizada por toda a aplicação. Dessa forma temos apenas um ponto de acesso central a esta instância da classe. No caso desse programa existira apenas uma classe para gerenciar as conexões entre a camada de negocios e a camada de dados.
+
+  A criação das [APIs do projeto](https://github.com/ES2-UFPI/TourMaker/tree/dev/APIs) foram feitas com base no Singleton. Exemplo: Existe apenas uma função para cada funcionalidade especifica (salvar dados; carregar dados; fazer login; fazer logout; ...), de forma que elas estão agrupadas em tipo de API (Banco de dados remoto; Banco de dados local; Pesquisas à API do Google Maps).
 
 ## Diagrama de Classe
 ![Diagrama de Classe](https://imgur.com/0vJHUWc.png)

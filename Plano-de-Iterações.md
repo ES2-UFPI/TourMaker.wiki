@@ -50,6 +50,12 @@
 <td>Adição de item para fazer</td>
 <td>Mayron Moura Soares Júnior</td>
 </tr>
+<tr>
+<td>31/01/2021</td>
+<td>0.6</td>
+<td>Review e Retrospective Iteração 3</td>
+<td>Mayron Moura Soares Júnior</td>
+</tr>
 </tbody>
 </table>
 
@@ -394,37 +400,40 @@
 <tbody>
 <tr>
 <td><a href="https://github.com/metangross">@Anderson</a></td>
-<td></td>
-<td></td>
+<td>Todas atividades atribuidas foram desenvolvidas</td>
+<td>1</td>
 </tr>
 <tr>
 <td><a href="https://github.com/gsnf">@GilSousa</a></td>
-<td></td>
-<td></td>
+<td>Todas atividades atribuidas foram desenvolvidas</td>
+<td>1</td>
 </tr>
 <tr>
 <td><a href="https://github.com/Marcus-W-Rocha">@Marcus</a></td>
-<td></td>
-<td></td>
+<td>Todas atividades atribuidas foram desenvolvidas</td>
+<td>1</td>
 </tr>
 <tr>
 <td><a href="https://github.com/mayronjr">@Mayronjr</a></td>
-<td></td>
-<td></td>
+<td>Todas atividades atribuidas foram desenvolvidas</td>
+<td>1</td>
 </tr>
 </table>
 
 ## Sprint Review
 
 ### O que foi planejado?
--
+- Permitir ao usuário criar e entrar numa conta
+- Permitir ao usuário modificar e excluir os seus comentários
+- Permitir ao usuário salvar roteiros para futuro acesso
+- Correção do Bug de ordenação dos PDIs no roteiro automático
+- Permitir o usuário selecionar o modo de seleção de PDIs no Roteiro Automático
 
 ### O que faltou ser implementado?
--
+- Todas as atividades foram implementas
 
 ## Sprint Retrospective
 ### Problemas
--
+- Imprevistos pessoais (Problemas com energia e internet)
+- Distanciamento Social
 
-### Ações Futuras
--
